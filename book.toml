@@ -1,0 +1,17 @@
+[book]
+authors = ["Kiwi Creator"]
+language = "en"
+multilingual = false
+src = "src"
+title = "The Kiwi Programming Language"
+
+[output.html]
+# Add a custom theme color to match a "Kiwi" fruit vibe (green)
+# theme = "ayu" 
+default-theme = "ayu"
+preferred-dark-theme = "ayu"
+
+[output.html.search]
+limit-results = 20
+teaser-word-count = 30
+use-boolean-and = true
